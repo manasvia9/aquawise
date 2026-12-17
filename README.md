@@ -60,3 +60,5 @@ Visual update: `static/images/farm-background.png` is the photographic farm back
 ## Visual assets
 
 The soil and crop selection cards use bundled, project-generated photographic-style images stored in `static/images/`. The farm background is `static/images/farm-background.png`. These are visual illustrations for the interface, not evidence of actual soil classification or crop condition. The irrigation recommendation remains a prototype estimate.
+
+To Check AquaWise Live : https://lnkd.in/dbwF5Rvc
